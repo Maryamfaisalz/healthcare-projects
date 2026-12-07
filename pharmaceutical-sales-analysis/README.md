@@ -131,11 +131,7 @@ Recommendations will be refined following the completion of the analysis.
 
 The final dashboard includes:
 
-<img
-  src="https://github.com/user-attachments/assets/3182cc10-712f-4b91-84d1-4a6cfd07b03e"
-  alt="Pharmaceutical Sales Analysis Dashboard"
-  width="100%"
-/>
+<img width="1706" height="1070" alt="Screenshot 2026-12-07 232050" src="https://github.com/user-attachments/assets/e2742f05-5cfa-425a-a4e1-9fcbafefcea9" />
 
 **Note:** The dashboard shown above is an interactive Power BI report. For the best experience, download the Power BI file (.pbix) to explore the interactive visualizations, filters, and insights.
 
